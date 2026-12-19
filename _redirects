@@ -1,0 +1,9 @@
+# Vecchi indirizzi del sito Wix -> home (301)
+/blog            /   301
+/it/blog         /   301
+/blog/*          /   301
+/it/blog/*       /   301
+/post/*          /   301
+/it/post/*       /   301
+/it              /   301
+/it/             /   301
