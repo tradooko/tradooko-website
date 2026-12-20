@@ -1,3 +1,13 @@
 <!DOCTYPE html>
-<html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Pagina non trovata - Tradooko</title></head>
-<body style="font-family:sans-serif;text-align:center;padding:15vh 20px"><h1>Pagina non trovata</h1><p><a href="https://www.tradooko.com/">Torna alla home di Tradooko</a></p></body></html>
+<html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex"><title>Pagina non trovata - Tradooko</title>
+<script>
+(function(){
+  var base = location.hostname.indexOf("github.io") > -1 ? "/tradooko-website/" : "/";
+  var p = location.pathname.toLowerCase();
+  if (/(^|\/)(post|blog|it|en|categories|category|tags|tag|archive|search)(\/|$)/.test(p.replace(base === "/" ? "" : "/tradooko-website", ""))) {
+    location.replace(base);
+  }
+})();
+</script>
+</head>
+<body style="font-family:sans-serif;text-align:center;padding:15vh 20px"><h1>Pagina non trovata</h1><p><a href="/">Torna alla home di Tradooko</a></p></body></html>
