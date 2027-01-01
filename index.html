@@ -5,8 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Tradooko - Traduttore Simultaneo e Continuo per Audio e Conversazioni</title>
 <meta name="description" content="Tradooko: traduttore simultaneo continuo e trascrizione in tempo reale in più di 50 lingue, per pubbliche amministrazioni, aeroporti, università e ospedali. Accessibile anche alle persone sorde.">
-<link rel="canonical" href="https://www.tradooko.com/">
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://www.tradooko.com/#org", "name": "Tradooko", "url": "https://www.tradooko.com/", "logo": "https://www.tradooko.com/img/logo.png", "email": "info@tradooko.com", "founder": {"@type": "Person", "name": "Niccolò Raffaelli"}, "address": {"@type": "PostalAddress", "addressLocality": "Grassina, Bagno a Ripoli", "postalCode": "50012", "addressRegion": "FI", "addressCountry": "IT"}}, {"@type": "WebSite", "@id": "https://www.tradooko.com/#site", "url": "https://www.tradooko.com/", "name": "Tradooko", "inLanguage": ["it", "en"], "publisher": {"@id": "https://www.tradooko.com/#org"}}]}</script>
+<link rel="canonical" href="https://www.tradooko.com/"><link rel="alternate" hreflang="it" href="https://www.tradooko.com/"><link rel="alternate" hreflang="en" href="https://www.tradooko.com/en/"><link rel="alternate" hreflang="x-default" href="https://www.tradooko.com/">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Tradooko"><meta property="og:locale" content="it_IT"><meta property="og:title" content="Tradooko - Traduttore Simultaneo e Continuo per Audio e Conversazioni"><meta property="og:description" content="Tradooko: traduttore simultaneo continuo e trascrizione in tempo reale in più di 50 lingue, per pubbliche amministrazioni, aeroporti, università e ospedali. Accessibile anche alle persone sorde."><meta property="og:url" content="https://www.tradooko.com/"><meta property="og:image" content="https://www.tradooko.com/img/app-hero.jpg"><script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://www.tradooko.com/#org", "name": "Tradooko", "url": "https://www.tradooko.com/", "logo": "https://www.tradooko.com/img/logo.png", "email": "info@tradooko.com", "founder": {"@type": "Person", "name": "Niccolò Raffaelli"}, "address": {"@type": "PostalAddress", "addressLocality": "Grassina, Bagno a Ripoli", "postalCode": "50012", "addressRegion": "FI", "addressCountry": "IT"}}, {"@type": "WebSite", "@id": "https://www.tradooko.com/#site", "url": "https://www.tradooko.com/", "name": "Tradooko", "inLanguage": "it", "publisher": {"@id": "https://www.tradooko.com/#org"}}]}</script>
 <style>
 :root{--bg:#09041a;--bg2:#10072a;--card:#180d38;--ink:#f6f2ff;--mute:#b9aedd;--acc:#c29bff;--acc2:#7a3cff;--line:#2f1d63;--r:18px}
 *{box-sizing:border-box;margin:0;padding:0}
@@ -145,6 +145,7 @@ footer{background:var(--bg2)}
 .nav .btn{white-space:nowrap;padding:10px 20px;font-size:.95rem}.nav .right{display:flex;align-items:center;gap:10px}
 @media(max-width:520px){.nav .btn{padding:8px 14px;font-size:.85rem}.nav .lang{padding:6px 10px}.logoimg{height:30px;width:auto}.nav{gap:10px}}
 .more summary{list-style:none;cursor:pointer;margin-top:28px;display:inline-block}.more summary::-webkit-details-marker{display:none}.more[open] summary{margin-bottom:0}
+a.lang{display:inline-block;text-decoration:none;line-height:1.4}
 </style>
 </head>
 <body>
@@ -158,7 +159,7 @@ footer{background:var(--bg2)}
     <li><a href="#chi-siamo" data-i="n4">Chi siamo</a></li>
     <li><a href="#premi" data-i="n5">Premi</a></li>
   </ul></nav>
-  <div class="right"><button class="lang" id="lang" aria-label="Language">EN</button><a class="btn" href="#contatti" data-i="n6">Contattaci</a></div>
+  <div class="right"><a class="lang" href="/en/" hreflang="en" lang="en" aria-label="English version">EN</a><a class="btn" href="#contatti" data-i="n6">Contattaci</a></div>
 </div></header>
 
 <main id="top">
@@ -318,55 +319,7 @@ footer{background:var(--bg2)}
 </div></footer>
 
 <script>
-const EN={
-n1:"Sectors",n2:"Solutions",n3:"Features",n4:"About",n5:"Awards",n6:"Contact us",
-h0:"Real-time transcription and translation",h1:"Understand everything,<br><em>include everyone.</em>",
-h2:"Everyone deserves to be understood. Tradooko transcribes and translates speech as it happens, for public administrations, airports, universities and hospitals. For deaf people too.",
-h3:"Request a demo",h4:"See how it works",c0:"Trusted by",
-s0:"Accessibility everywhere",s1:"Wherever people need to understand each other.",s2:"At the counter, in class, at the gate, on the ward: Tradooko removes the barrier of language and hearing while people talk.",
-s3t:"Public administration",s3:"Communication with international and deaf citizens at the counter.",
-s4t:"Universities, schools, conferences and events",s4:"Support for international and deaf students during lessons.",
-s5t:"Airports",s5:"Assistance for multilingual and deaf passengers, even in emergencies.",
-s6t:"Hospitals",s6:"Better patient care and clearer communication with staff.",
-s7t:"Retail",s7:"Accessibility for deaf and international customers.",
-s3b:"At the counter, international and deaf citizens are heard and understood, with no interpreter to book. <a href=\"/comuni/\" style=\"text-decoration:underline\">Learn more (in Italian)</a>",s4b:"International and deaf students and attendees follow lessons, conferences and events live, in their own language. <a href=\"/universita/\" style=\"text-decoration:underline\">Universities and schools</a> · <a href=\"/events/\" style=\"text-decoration:underline\">Conferences and events</a> (in Italian)",s5b:"Information and help for multilingual and deaf passengers, even in emergencies. <a href=\"/aeroporti/\" style=\"text-decoration:underline\">Learn more (in Italian)</a>",s6b:"Doctors and nurses talk with patients, for clearer and more humane care.",s7b:"Every customer, deaf or international, can be welcomed and served like everyone else.",
-e0:"ENS approval",e1:"Approved by the Italian National Association of the Deaf (ENS), Florence Provincial Section.",e2:"Tradooko is approved by the Italian National Association of the Deaf (ENS), Florence Provincial Section. Because inclusion is built together with the people who live it every day.",
-pr0:"In the press",pr1:"Tradooko in the news.",pr2t:"GoNews",pr2:"A Florence app for simultaneous translation, useful for deaf people.",pr3t:"Notizie.it",pr3:"Tradooko wins the Accessibility For Future 2025 Startup Competition.",pr4t:"La Nazione",pr4:"Tradooko is born in Florence: simultaneous translation in one click, with live captions for people who cannot hear.",pr5t:"La Nazione",pr5:"Bagno a Ripoli will be the first Italian municipality to adopt Tradooko, after the certification by the Florence section of the Italian National Association of the Deaf.",pr6t:"La Nazione",pr6:"Impruneta also chooses Tradooko for its public relations office, to talk with foreign citizens.",pr7t:"La Nazione",pr7:"Tradooko awarded for innovation and inclusion by the Comitato dei Cento.",pr8t:"Luce (QN)",pr8:"Tradooko, the simultaneous translation app designed for deaf people too, from a Florence startup.",pr9t:"inToscana",pr9:"The Tuscan app created by Niccolò Raffaelli, a tool for inclusion for people who cannot communicate freely.",pr10t:"Dai Colli Fiorentini",pr10:"From a garage in Grassina to the world's first continuous simultaneous translation app.",pr11t:"Qui Antella",pr11:"The app made in Grassina: continuous simultaneous translation, with a social function for deaf people.",pr12t:"Qui Antella",pr12:"The agreement between the Florence section of the Italian National Association of the Deaf and Tradooko on access to public services for deaf people.",pr13t:"055 Firenze",pr13:"The app that makes services easier to reach for deaf people is born, after the agreement with ENS Florence.",pr14t:"Piana Notizie",pr14:"The agreement between ENS Florence and Tradooko to break language barriers and ease access to services.",pr15:"All articles (+7)",pd0:"Products",pd1:"One product for every situation.",pd2:"From the tablet at the airport to the town hall counter, all the way to live events.",pd3t:"Tradooko Stand Alone",pd3b:"The tablet on a floor stand, ready to use. Place it at an airport, at reception or at the entrance: people speak, read the translation and are understood, with nothing to install.",pd4t:"Tradooko Dual",pd4b:"Designed for counters, like those in town halls. Connect a laptop and a tablet, or two tablets: the staff member on one side, the citizen on the other, each in their own language.",pd5t:"Tradooko Events",vd1:"Watch the video",vd2:"The video loads from YouTube only when you press play.",vd4:"Open on YouTube",pd5b:"To translate events live. Conferences, lessons and meetings become understandable to everyone: just scan a QR code with your phone to follow the translation and captions in real time, in your own language. <a href=\"/events/\" style=\"text-decoration:underline\">Learn more (in Italian)</a>",n7:"Products",
-fn0:"Features",fn10:"Everything you need to understand each other, right away.",fn11:"The new Tradooko web app transcribes and translates the conversation in real time, from any device with a browser.",fn12:"Want to see it in action? Request a demo and discover Tradooko in your own setting.",
-fn1t:"No installation",fn1:"It opens in the browser on smartphones, tablets and computers, and can be added to the Home screen like an app. No dedicated hardware needed.",
-fn2t:"50+ languages",fn2:"Pick the two languages of the conversation: Tradooko recognizes which one is being spoken, with no button to press at every sentence. Your hands stay free.",
-fn3t:"Two modes",fn3:"Transcription turns speech into text in real time. Translate renders it in the other language, with audio and transcript or with subtitles only.",
-fn4t:"Noisy environment",fn4:"A switch on the main screen gives priority to the nearby voice and ignores distant sounds. Useful in crowded rooms, on the street or with background music.",
-fn5t:"Written reply",fn5:"Anyone who cannot or prefers not to speak types a message, in a chat-bubble view. Tradooko translates it and reads it aloud in the other person's language.",
-fn6t:"Personal and company glossary",fn6:"Names, brands, acronyms and technical terms are translated the way you want. Add them by hand, by voice or by importing a file (.txt, .csv, .docx); the company glossary is shared among members of the same company.",
-fn7t:"Accessible to deaf people",fn7:"Real-time subtitles, adjustable text and colors, and written replies read aloud.",
-fn8t:"Optional history",fn8:"Turned on only if the company wants it. It is encrypted and deleted automatically after the period the company sets; data can be exported or deleted.",
-fn9t:"Privacy and security",fn9:"Audio is never saved. Data is handled in line with GDPR, with protected settings and one device per account.",
-ill:"Illustrative images.",pm0:"Awards and recognition",pm1:"Recognized for inclusion.",pm2t:"Best Digital Startup for Inclusion",pm2m:"Accessibility for Future 2025 · Udine, September 2025",pm2:"Tradooko won the startup competition at Accessibility for Future 2025.",pm2c:"Photos © Willeasy Srl",pm3t:"Recognition from the Comitato dei Cento",pm3:"From foreigners to deaf people: a recognition for Tradooko.",
-q1:"Communication is <em>a right</em>, not a privilege.",
-t0:"Technology",t1:"A simpler way to talk, in any language.",
-t2:"One tap on the microphone and you can speak without interruption: Tradooko listens, transcribes and translates while the conversation goes on.",
-t3t:"Transcription",t3:"Speech becomes text live, with a searchable history.",
-t4t:"Translation",t4:"Pick your languages, swap with one tap and talk without pauses.",
-t5t:"Import",t5:"Upload an audio file and get transcription and translation right away.",
-t6:"Previous transcriptions stay saved, even after closing the app. Works in the browser and can be installed on any smartphone or tablet.",
-o0:"Business solutions",o1:"Three ways to get started.",o2:"Choose the option that fits your organization.",
-o3t:"Hardware + License",o3:"A preconfigured iPad with license included, ready from day one.",
-o4t:"License only",o4:"A commercial license for the devices you already own.",
-o5t:"Custom solution",o5:"Integration with your IT systems and multi-site rollouts.",
-a0:"About us",a1:"A startup born in Florence.",
-a2:"Tradooko is based in Grassina, Bagno a Ripoli (Florence). Founder Niccolò Raffaelli is an industrial designer with a background in luxury and design.",
-a3t:"Our mission",a3:"Remove language and sensory barriers where people most need to understand each other.",
-p0:"Awards · September 2025, Udine",p1:"Best Digital Startup for Inclusion",p2:"Winner of the Accessibility for Future 2025 startup competition.",
-f1:"Want to know more?",f2:"Write to us and we'll show you Tradooko in your own setting."
-};
-const els=[...document.querySelectorAll("[data-i]")];
-const IT={};els.forEach(e=>IT[e.dataset.i]=e.innerHTML);
-let cur="it";
-const btn=document.getElementById("lang");
-function set(l){cur=l;const d=l==="en"?EN:IT;els.forEach(e=>{const v=d[e.dataset.i];if(v!==undefined)e.innerHTML=v});document.documentElement.lang=l;btn.textContent=l==="en"?"IT":"EN";try{localStorage.setItem("l",l)}catch(_){}}
-btn.onclick=()=>set(cur==="it"?"en":"it");
-try{if(localStorage.getItem("l")==="en")set("en")}catch(_){}
+
 
 (function(){var b=document.getElementById('vidplay');if(!b)return;
 b.addEventListener('click',function(){var box=document.getElementById('vidbox');

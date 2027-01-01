@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>Tradooko - Simultaneous and Continuous Translator for Audio and Conversations</title>
+<meta content="Tradooko: traduttore simultaneo continuo e trascrizione in tempo reale in più di 50 lingue, per pubbliche amministrazioni, aeroporti, università e ospedali. Accessibile anche alle persone sorde." name="description"/>
+<link href="https://www.tradooko.com/" rel="canonical"/>
+<meta property="og:type" content="website"><meta property="og:site_name" content="Tradooko"><meta property="og:locale" content="en_GB"><meta property="og:title" content="Tradooko - Simultaneous and Continuous Translator for Audio and Conversations"><meta property="og:description" content="Tradooko: continuous simultaneous translation and real-time transcription in more than 50 languages, for public administrations, airports, universities and hospitals. Accessible to deaf people too."><meta property="og:url" content="https://www.tradooko.com/en/"><meta property="og:image" content="https://www.tradooko.com/img/app-hero.jpg"><script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://www.tradooko.com/#org", "name": "Tradooko", "url": "https://www.tradooko.com/", "logo": "https://www.tradooko.com/img/logo.png", "email": "info@tradooko.com", "founder": {"@type": "Person", "name": "Niccolò Raffaelli"}, "address": {"@type": "PostalAddress", "addressLocality": "Grassina, Bagno a Ripoli", "postalCode": "50012", "addressRegion": "FI", "addressCountry": "IT"}}, {"@type": "WebSite", "@id": "https://www.tradooko.com/#site", "url": "https://www.tradooko.com/", "name": "Tradooko", "inLanguage": "en", "publisher": {"@id": "https://www.tradooko.com/#org"}}]}</script>
+<style>
+:root{--bg:#09041a;--bg2:#10072a;--card:#180d38;--ink:#f6f2ff;--mute:#b9aedd;--acc:#c29bff;--acc2:#7a3cff;--line:#2f1d63;--r:18px}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1120px;margin:0 auto;padding:0 22px}
+header{position:sticky;top:0;z-index:20;background:rgba(9,4,26,.85);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:66px}
+.logo{font-weight:800;font-size:1.35rem;letter-spacing:-.02em}
+.reg{font-size:.45em;font-weight:600;margin-left:2px;vertical-align:super;color:var(--mute)}
+.logo span{color:var(--acc)}
+nav ul{display:flex;gap:26px;list-style:none;font-size:.95rem;color:var(--mute)}
+nav a:hover{color:var(--ink)}
+.right{display:flex;gap:10px;align-items:center}
+.lang{background:none;border:1px solid var(--line);color:var(--ink);border-radius:999px;padding:6px 12px;font-size:.85rem;cursor:pointer}
+.btn{display:inline-block;background:linear-gradient(135deg,#9a5cff,#6a22ff);color:#fff;font-weight:700;box-shadow:0 0 28px rgba(122,60,255,.45);padding:12px 24px;border-radius:999px}
+.btn.ghost{background:none;color:var(--ink);border:1px solid var(--line)}
+.btn:hover{filter:brightness(1.1)}
+.hero{position:relative;padding:96px 0 72px;background:radial-gradient(900px 400px at 80% -10%,rgba(122,60,255,.25),transparent),radial-gradient(700px 400px at 0% 10%,rgba(194,155,255,.18),transparent)}
+.hero::before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(154,92,255,.09) 1px,transparent 1px),linear-gradient(90deg,rgba(154,92,255,.09) 1px,transparent 1px);background-size:44px 44px;-webkit-mask-image:radial-gradient(ellipse at 50% 30%,#000 25%,transparent 75%);mask-image:radial-gradient(ellipse at 50% 30%,#000 25%,transparent 75%);pointer-events:none}
+.hero .wrap{position:relative}
+.card{transition:border-color .2s,box-shadow .2s,transform .2s}
+.card:hover{border-color:var(--acc2);box-shadow:0 0 32px rgba(122,60,255,.25);transform:translateY(-3px)}
+h1 em,.quote em{background:linear-gradient(90deg,#d8bfff,#8f55ff);-webkit-background-clip:text;background-clip:text;color:transparent}
+.eyebrow{font-family:ui-monospace,SFMono-Regular,Menlo,monospace}
+.eyebrow::before{content:"// ";opacity:.6}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:center}
+h1{font-size:clamp(2.2rem,5.2vw,3.9rem);line-height:1.05;letter-spacing:-.03em;font-weight:800}
+h1 em{font-style:normal;color:var(--acc)}
+.lead{color:var(--mute);font-size:1.15rem;margin:22px 0 32px;max-width:560px}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.phone{background:var(--card);border:1px solid var(--line);border-radius:34px;padding:18px;max-width:320px;margin-left:auto;box-shadow:0 30px 80px rgba(0,0,0,.45)}
+.phone .bar{display:flex;gap:8px;margin-bottom:14px}
+.chip{background:var(--bg2);border:1px solid var(--line);border-radius:999px;padding:6px 12px;font-size:.8rem;color:var(--mute)}
+.bubble{border-radius:14px;padding:12px 14px;margin:8px 0;font-size:.9rem}
+.b1{background:var(--bg2);color:var(--mute)}
+.b2{background:rgba(194,155,255,.14);border:1px solid rgba(194,155,255,.35)}
+.mic{margin:16px auto 4px;width:58px;height:58px;border-radius:50%;background:linear-gradient(135deg,#9a5cff,#6a22ff);display:grid;place-items:center;color:#fff;box-shadow:0 0 30px rgba(154,92,255,.7);font-size:1.4rem}
+section{padding:84px 0}
+.alt{background:var(--bg2)}
+.eyebrow{color:var(--acc);font-weight:700;font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;margin-bottom:12px}
+h2{font-size:clamp(1.7rem,3.4vw,2.5rem);letter-spacing:-.02em;line-height:1.15;margin-bottom:14px}
+.sub{color:var(--mute);max-width:640px;margin-bottom:44px}
+.grid{display:grid;gap:18px}
+.g5{grid-template-columns:repeat(auto-fit,minmax(190px,1fr))}
+.g3{grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:26px}
+.card h3{font-size:1.1rem;margin-bottom:8px}
+.card p{color:var(--mute);font-size:.95rem}
+.ico{width:52px;height:52px;border-radius:14px;background:rgba(122,60,255,.16);border:1px solid var(--line);display:grid;place-items:center;margin-bottom:14px}
+svg{fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.ico svg{width:28px;height:28px;color:var(--acc)}
+.mic svg{width:28px;height:28px}
+.chip svg{width:14px;height:14px;vertical-align:-2px}
+.award .t svg{width:34px;height:34px;color:var(--acc)}
+.clients{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
+.clients span{border:1px solid var(--line);background:var(--card);padding:10px 18px;border-radius:999px;color:var(--mute);font-size:.92rem}
+.quote{font-size:clamp(1.5rem,3.4vw,2.4rem);font-weight:700;letter-spacing:-.02em;text-align:center;max-width:820px;margin:0 auto;line-height:1.25}
+.quote em{font-style:normal;color:var(--acc)}
+.award{display:flex;gap:22px;align-items:center;background:linear-gradient(135deg,rgba(194,155,255,.12),rgba(122,60,255,.12));border:1px solid var(--line);border-radius:var(--r);padding:30px}
+.award .t{width:72px;height:72px;flex:none;border-radius:20px;background:rgba(122,60,255,.2);border:1px solid var(--line);display:grid;place-items:center}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+.final{text-align:center}
+.final .btn{margin-top:22px;font-size:1.05rem}
+footer{border-top:1px solid var(--line);padding:38px 0;color:var(--mute);font-size:.9rem}
+.foot{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}
+.foot a:hover{color:var(--ink)}
+.foot ul{list-style:none;display:flex;gap:18px;flex-wrap:wrap}
+.vid{max-width:880px;margin:0 auto}
+.vid-box{position:relative;width:100%;aspect-ratio:16/9;border-radius:18px;overflow:hidden;border:1px solid var(--line);background:linear-gradient(135deg,#2b1466,#6a22ff 55%,#9a5cff);box-shadow:0 18px 50px rgba(106,34,255,.28)}
+.vid-play{position:absolute;inset:0;width:100%;height:100%;border:0;background:none;color:#fff;cursor:pointer;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;font:inherit;font-weight:700;font-size:1.05rem}
+.vid-play span.c{width:76px;height:76px;border-radius:50%;background:rgba(255,255,255,.95);display:flex;align-items:center;justify-content:center;box-shadow:0 0 36px rgba(255,255,255,.35);transition:transform .2s}
+.vid-play:hover span.c,.vid-play:focus-visible span.c{transform:scale(1.08)}
+.vid-play:focus-visible{outline:3px solid #fff;outline-offset:-6px}
+.vid-play svg{width:30px;height:30px;fill:#6a22ff;margin-left:4px}
+.vid-box iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.vid-note{color:var(--mute);font-size:.85rem;text-align:center;margin-top:12px}
+.vid-note a{text-decoration:underline}
+.photo{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:14px;display:block;margin-bottom:18px;border:1px solid var(--line)}
+.shot{width:100%;max-width:330px;margin-left:auto;display:block;border-radius:30px;border:1px solid var(--line);box-shadow:0 30px 80px rgba(0,0,0,.5),0 0 70px rgba(122,60,255,.35)}
+.logos{display:flex;flex-wrap:wrap;gap:14px;justify-content:center;align-items:center}
+.logos img{height:54px;width:auto;max-width:150px;object-fit:contain;background:#fff;border-radius:12px;padding:8px 12px}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:center}
+.split img{width:100%;border-radius:var(--r);border:1px solid var(--line);box-shadow:0 20px 60px rgba(0,0,0,.4)}
+.ens{border:1px solid var(--acc2);background:linear-gradient(135deg,rgba(122,60,255,.25),rgba(24,13,56,.92));border-radius:24px;padding:46px;box-shadow:0 0 60px rgba(122,60,255,.2)}
+.ens h2{font-size:clamp(1.8rem,3.8vw,2.7rem)}
+.ens p{color:var(--mute);font-size:1.08rem;max-width:760px}
+.seal{display:inline-flex;gap:10px;align-items:center;border:1px solid var(--acc2);border-radius:999px;padding:8px 16px;font-size:.85rem;color:var(--acc);margin-bottom:20px}
+.seal svg{width:18px;height:18px}
+.logoimg{height:34px;width:auto;display:block}
+.logo{display:flex;align-items:flex-start;gap:2px}
+@media(max-width:820px){.split{grid-template-columns:1fr}.ens{padding:28px}.shot{margin:0 auto}nav{display:none}.hero-grid,.about{grid-template-columns:1fr}.phone{margin:0 auto}.hero{padding-top:60px}section{padding:60px 0}}
+
+/* ===== Tema chiaro, colorato, tonalita viola ===== */
+:root{--bg:#fdfbff;--bg2:#f4eeff;--card:#fff;--ink:#1d1236;--mute:#5f5680;--acc:#7a3cff;--acc2:#b05cff;--line:#e6dcfb}
+body{background:var(--bg)}
+header{background:rgba(253,251,255,.85)}
+.logo{background:linear-gradient(135deg,#4b1bb8,#7a3cff);padding:7px 14px;border-radius:14px;align-items:flex-start}
+.reg{color:#fff;opacity:.85}
+.hero{background:radial-gradient(620px 380px at 88% 0%,rgba(255,122,200,.32),transparent),radial-gradient(760px 420px at 0% 8%,rgba(122,60,255,.22),transparent),radial-gradient(520px 320px at 62% 105%,rgba(90,170,255,.28),transparent)}
+.hero::before{display:none}
+h1 em,.quote em{background:linear-gradient(90deg,#7a3cff,#ff5fb0);-webkit-background-clip:text;background-clip:text;color:transparent}
+.eyebrow{font-family:inherit;letter-spacing:.12em}
+.eyebrow::before{content:""}
+.btn{color:#fff;box-shadow:0 10px 26px rgba(122,60,255,.35)}
+.btn.ghost{background:#fff;color:var(--acc);border:1px solid var(--line);box-shadow:none}
+.shot{box-shadow:0 30px 70px rgba(122,60,255,.28),0 0 0 8px rgba(255,255,255,.7)}
+.card{box-shadow:0 8px 30px rgba(122,60,255,.07)}
+.card:hover{box-shadow:0 16px 44px rgba(122,60,255,.2);border-color:var(--acc2)}
+.split img{box-shadow:0 20px 50px rgba(122,60,255,.2)}
+.logos img{border:1px solid var(--line)}
+.grid .card:nth-child(3n+2) .ico{background:rgba(255,95,176,.14)}
+.grid .card:nth-child(3n+2) .ico svg{color:#e0328f}
+.grid .card:nth-child(3n+3) .ico{background:rgba(70,150,255,.14)}
+.grid .card:nth-child(3n+3) .ico svg{color:#2f6fe0}
+.ens{background:linear-gradient(135deg,#6a22ff,#a45cff 55%,#ff7ac8);border:0;box-shadow:0 24px 60px rgba(122,60,255,.35)}
+.ens h2,.ens p{color:#fff}
+.ens p{opacity:.92}
+.seal{border-color:rgba(255,255,255,.7);color:#fff}
+.award{background:linear-gradient(135deg,rgba(255,122,200,.16),rgba(122,60,255,.14));border:1px solid var(--line)}
+#contatti{background:linear-gradient(135deg,#6a22ff,#a45cff 55%,#ff7ac8);color:#fff}
+#contatti .sub{color:rgba(255,255,255,.92)}
+#contatti .btn{background:#fff;color:#4b1bb8;box-shadow:0 10px 30px rgba(0,0,0,.18)}
+footer{background:var(--bg2)}
+.logo{background:none;padding:0;border-radius:0}.logoimg{height:40px;width:auto;display:block}
+.award-block{margin-top:38px}
+.award-block h3{font-size:1.35rem;margin-bottom:4px}
+.award-block .meta{color:var(--acc);font-weight:600;font-size:.92rem;margin-bottom:8px}
+.award-block p{color:var(--mute)}
+.gallery{display:grid;gap:14px;margin-top:20px}
+.g3p{grid-template-columns:repeat(3,1fr)}.g2p{grid-template-columns:repeat(2,1fr)}
+.gallery img{width:100%;height:100%;aspect-ratio:3/2;object-fit:cover;border-radius:var(--r);border:1px solid var(--line);box-shadow:0 12px 36px rgba(122,60,255,.15);display:block}
+.credit{font-size:.78rem;margin-top:8px}
+@media(max-width:820px){.g3p,.g2p{grid-template-columns:1fr}}
+.nav .btn{white-space:nowrap;padding:10px 20px;font-size:.95rem}.nav .right{display:flex;align-items:center;gap:10px}
+@media(max-width:520px){.nav .btn{padding:8px 14px;font-size:.85rem}.nav .lang{padding:6px 10px}.logoimg{height:30px;width:auto}.nav{gap:10px}}
+.more summary{list-style:none;cursor:pointer;margin-top:28px;display:inline-block}.more summary::-webkit-details-marker{display:none}.more[open] summary{margin-bottom:0}
+a.lang{display:inline-block;text-decoration:none;line-height:1.4}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+<a aria-label="Tradooko" class="logo" href="#top"><img alt="Tradooko®" class="logoimg" src="/img/logo.png"/></a>
+<nav><ul>
+<li><a data-i="n1" href="#settori">Sectors</a></li>
+<li><a data-i="n2" href="#soluzioni">Solutions</a></li>
+<li><a data-i="n3" href="#tecnologia">Features</a></li>
+<li><a data-i="n7" href="#prodotti">Products</a></li>
+<li><a data-i="n4" href="#chi-siamo">About</a></li>
+<li><a data-i="n5" href="#premi">Awards</a></li>
+</ul></nav>
+<div class="right"><a class="lang" href="/" hreflang="it" lang="it" aria-label="Versione italiana">IT</a><a class="btn" data-i="n6" href="#contatti">Contact us</a></div>
+</div></header>
+<main id="top">
+<section class="hero"><div class="wrap hero-grid">
+<div>
+<div class="eyebrow" data-i="h0">Real-time transcription and translation</div>
+<h1 data-html="" data-i="h1">Understand everything,<br/><em>include everyone.</em></h1>
+<p class="lead" data-i="h2">Everyone deserves to be understood. Tradooko transcribes and translates speech as it happens, for public administrations, airports, universities and hospitals. For deaf people too.</p>
+<div class="cta"><a class="btn" data-i="h3" href="#contatti">Request a demo</a><a class="btn ghost" data-i="h4" href="#tecnologia">See how it works</a></div>
+</div>
+<img alt="The Tradooko app during a translated conversation" class="shot" fetchpriority="high" src="/img/app-hero.jpg"/>
+</div></section>
+<section style="padding:44px 0"><div class="wrap">
+<p class="eyebrow" data-i="c0" style="text-align:center">Trusted by</p>
+<div class="logos"><img alt="Toscana Aeroporti" loading="lazy" src="/img/logo-toscana-aeroporti.jpg"/><img alt="OPA Pisa" loading="lazy" src="/img/logo-opa-pisa.png"/><img alt="Municipality of Bagno a Ripoli" loading="lazy" src="/img/logo-bagno-a-ripoli.jpg"/><img alt="Municipality of Impruneta" loading="lazy" src="/img/logo-impruneta.jpg"/><img alt="IED Firenze" loading="lazy" src="/img/logo-ied-firenze.jpg"/><img alt="IED Torino" loading="lazy" src="/img/logo-ied-torino.jpg"/><img alt="IED Cagliari" loading="lazy" src="/img/logo-ied-cagliari.jpg"/><img alt="SYSCAM Srl" loading="lazy" src="/img/logo-syscam.jpg"/><img alt="Deaf Yana Viaggi" loading="lazy" src="/img/logo-deaf-yana-viaggi.jpg"/><img alt="City Vision" loading="lazy" src="/img/logo-city-vision.jpg"/><img alt="will easy" loading="lazy" src="/img/logo-will-easy.png"/></div>
+</div></section>
+<section class="alt" id="settori"><div class="wrap">
+<div class="eyebrow" data-i="s0">Accessibility everywhere</div>
+<h2 data-i="s1">Wherever people need to understand each other.</h2>
+<p class="sub" data-i="s2">At the counter, in class, at the gate, on the ward: Tradooko removes the barrier of language and hearing while people talk.</p>
+<div class="grid g3">
+<div class="card"><img alt="A municipal counter: an officer and a citizen talk with Tradooko on the screen" class="photo" loading="lazy" src="/img/pa-comune.jpg"/><h3 data-i="s3t">Public administration</h3><p data-i="s3b">At the counter, international and deaf citizens are heard and understood, with no interpreter to book. <a href="/en/municipalities/" style="text-decoration:underline">Discover the solution for municipalities</a></p></div>
+<div class="card"><img alt="A lesson in class: the teacher speaks and the Tradooko translation appears on the big screen and on a student's phone" class="photo" loading="lazy" src="/img/aula-lezione.jpg"/><h3 data-i="s4t">Universities, schools, conferences and events</h3><p data-i="s4b">International and deaf students and attendees follow lessons, conferences and events live, in their own language. <a href="/en/universities/" style="text-decoration:underline">Universities and schools</a> · <a href="/en/events/" style="text-decoration:underline">Conferences and events</a></p></div>
+<div class="card"><img alt="Tradooko used in an airport" class="photo" loading="lazy" src="/img/aeroporto.jpg"/><h3 data-i="s5t">Airports</h3><p data-i="s5b">Information and help for multilingual and deaf passengers, even in emergencies. <a href="/en/airports/" style="text-decoration:underline">Discover the solution for airports</a></p></div>
+<div class="card"><img alt="Tradooko used in a hospital" class="photo" loading="lazy" src="/img/ambulatorio.jpg"/><h3 data-i="s6t">Hospitals</h3><p data-i="s6b">Doctors and nurses talk with patients, for clearer and more humane care.</p></div>
+<div class="card"><img alt="Tradooko in a shop" class="photo" loading="lazy" src="/img/boutique.jpg"/><h3 data-i="s7t">Retail</h3><p data-i="s7b">Every customer, deaf or international, can be welcomed and served like everyone else.</p></div>
+</div>
+<p class="sub" data-i="ill" style="margin:22px 0 0;font-size:.82rem">Illustrative images.</p>
+</div></section>
+<section><div class="wrap split">
+<p class="quote" data-html="" data-i="q1" style="text-align:left">Communication is <em>a right</em>, not a privilege.</p>
+<img alt="Inclusive meeting with deaf and hearing people and captions on screen" loading="lazy" src="/img/team-inclusivo.jpg"/>
+</div></section>
+<section><div class="wrap"><div class="ens">
+<div class="seal"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M12 3l7 3v5c0 5-3 8-7 10-4-2-7-5-7-10V6z"></path><path d="M9 12l2 2 4-4"></path></svg><span data-i="e0">ENS approval</span></div>
+<h2 data-i="e1">Approved by the Italian National Association of the Deaf (ENS), Florence Provincial Section.</h2>
+<p data-i="e2">Tradooko is approved by the Italian National Association of the Deaf (ENS), Florence Provincial Section. Because inclusion is built together with the people who live it every day.</p>
+</div></div></section>
+<section class="alt" id="tecnologia"><div class="wrap">
+<div class="split" style="margin-bottom:48px">
+<div>
+<div class="eyebrow" data-i="fn0">Features</div>
+<h2 data-i="fn10">Everything you need to understand each other, right away.</h2>
+<p class="sub" data-i="fn11" style="margin:0">The new Tradooko web app transcribes and translates the conversation in real time, from any device with a browser.</p>
+</div>
+<img alt="A desk operator using Tradooko on a tablet to talk with a customer" loading="lazy" src="/img/desk-informazioni.jpg"/>
+</div>
+<div class="grid g3"><div class="card"><div class="ico"><svg aria-hidden="true" viewbox="0 0 24 24"><rect height="16" rx="2" width="18" x="3" y="4"></rect><path d="M3 9h18"></path></svg></div><h3 data-i="fn1t">No installation</h3><p data-i="fn1">It opens in the browser on smartphones, tablets and computers, and can be added to the Home screen like an app. No dedicated hardware needed.</p></div><div class="card"><div class="ico"><svg aria-hidden="true" viewbox="0 0 24 24"><circle cx="12" cy="12" r="9"></circle><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"></path></svg></div><h3 data-i="fn2t">50+ languages</h3><p data-i="fn2">Pick the two languages of the conversation: Tradooko recognizes which one is being spoken, with no button to press at every sentence. Your hands stay free.</p></div><div class="card"><div class="ico"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M4 7h10M4 12h16M4 17h10"></path></svg></div><h3 data-i="fn3t">Two modes</h3><p data-i="fn3">Transcription turns speech into text in real time. Translate renders it in the other language, with audio and transcript or with subtitles only.</p></div><div class="card"><div class="ico"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M3 12h2M7 8v8M11 5v14M15 8v8M19 10v4"></path></svg></div><h3 data-i="fn4t">Noisy environment</h3><p data-i="fn4">A switch on the main screen gives priority to the nearby voice and ignores distant sounds. Useful in crowded rooms, on the street or with background music.</p></div><div class="card"><div class="ico"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"></path></svg></div><h3 data-i="fn5t">Written reply</h3><p data-i="fn5">Anyone who cannot or prefers not to speak types a message, in a chat-bubble view. Tradooko translates it and reads it aloud in the other person's language.</p></div><div class="card"><div class="ico"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M5 4h11a3 3 0 0 1 3 3v13H8a3 3 0 0 1-3-3z"></path><path d="M5 17a3 3 0 0 1 3-3h11"></path></svg></div><h3 data-i="fn6t">Personal and company glossary</h3><p data-i="fn6">Names, brands, acronyms and technical terms are translated the way you want. Add them by hand, by voice or by importing a file (.txt, .csv, .docx); the company glossary is shared among members of the same company.</p></div><div class="card"><div class="ico"><svg aria-hidden="true" viewbox="0 0 24 24"><rect height="14" rx="3" width="18" x="3" y="5"></rect><path d="M8 11h3M8 15h6M14 11h2"></path></svg></div><h3 data-i="fn7t">Accessible to deaf people</h3><p data-i="fn7">Real-time subtitles, adjustable text and colors, and written replies read aloud.</p></div><div class="card"><div class="ico"><svg aria-hidden="true" viewbox="0 0 24 24"><circle cx="12" cy="12" r="9"></circle><path d="M12 7v5l3 2"></path></svg></div><h3 data-i="fn8t">Optional history</h3><p data-i="fn8">Turned on only if the company wants it. It is encrypted and deleted automatically after the period the company sets; data can be exported or deleted.</p></div><div class="card"><div class="ico"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M12 3l7 3v5c0 5-3 8-7 10-4-2-7-5-7-10V6z"></path><path d="M9 12l2 2 4-4"></path></svg></div><h3 data-i="fn9t">Privacy and security</h3><p data-i="fn9">Audio is never saved. Data is handled in line with GDPR, with protected settings and one device per account.</p></div></div>
+<div class="vid" id="video" style="margin-top:56px">
+<div class="vid-box" id="vidbox"><button class="vid-play" id="vidplay" type="button"><span class="c"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M8 5v14l11-7z"></path></svg></span><span data-i="vd1">Watch the video</span></button></div>
+<p class="vid-note"><span data-i="vd2">The video loads from YouTube only when you press play.</span> <a data-i="vd4" href="https://youtu.be/jw556zj5iB4" rel="noopener" target="_blank">Open on YouTube</a></p>
+</div>
+<div style="text-align:center;margin-top:44px">
+<p class="sub" data-i="fn12" style="margin:0 auto 18px">Want to see it in action? Request a demo and discover Tradooko in your own setting.</p>
+<a class="btn" data-i="h3" href="#contatti">Request a demo</a>
+</div>
+</div></section>
+<section id="prodotti"><div class="wrap">
+<div class="eyebrow" data-i="pd0">Products</div>
+<h2 data-i="pd1">One product for every situation.</h2>
+<p class="sub" data-i="pd2">From the tablet at the airport to the town hall counter, all the way to live events.</p>
+<div class="grid g3">
+<div class="card"><img alt="Tablet with Tradooko on a floor stand in an airport" class="photo" loading="lazy" src="/img/prodotto-standalone.jpg"/><h3 data-i="pd3t">Tradooko Stand Alone</h3><p data-i="pd3b">The tablet on a floor stand, ready to use. Place it at an airport, at reception or at the entrance: people speak, read the translation and are understood, with nothing to install.</p></div>
+<div class="card"><img alt="A municipal counter seen from both sides: the clerk with the computer, the citizen with the tablet" class="photo" loading="lazy" src="/img/prodotto-dual.jpg"/><h3 data-i="pd4t">Tradooko Dual</h3><p data-i="pd4b">Designed for counters, like those in town halls. Connect a laptop and a tablet, or two tablets: the staff member on one side, the citizen on the other, each in their own language.</p></div>
+<div class="card"><img alt="Conference: the speaker talks on stage and the Tradooko translation appears on the big screen and on an attendee's phone" class="photo" loading="lazy" src="/img/prodotto-events.jpg"/><h3 data-i="pd5t">Tradooko Events</h3><p data-i="pd5b">To translate events live. Conferences, lessons and meetings become understandable to everyone: just scan a QR code with your phone to follow the translation and captions in real time, in your own language. <a href="/en/events/" style="text-decoration:underline">Learn more</a></p></div>
+</div>
+</div></section>
+<section class="alt" id="soluzioni"><div class="wrap">
+<div class="eyebrow" data-i="o0">Business solutions</div>
+<h2 data-i="o1">Three ways to get started.</h2>
+<p class="sub" data-i="o2">Choose the option that fits your organization.</p>
+<div class="grid g3">
+<div class="card"><img alt="iPad showing the Tradooko screen" class="photo" loading="lazy" src="/img/hardware-ipad.jpg"/><h3 data-i="o3t">Hardware + License</h3><p data-i="o3">A preconfigured iPad with license included, ready from day one.</p></div>
+<div class="card"><img alt="The Tradooko web app, software only" class="photo" loading="lazy" src="/img/solo-licenza.jpg"/><h3 data-i="o4t">License only</h3><p data-i="o4">A commercial license for the devices you already own.</p></div>
+<div class="card"><img alt="Tradooko integrated with airports, public bodies, healthcare, universities and IT systems" class="photo" loading="lazy" src="/img/soluzione-su-misura.jpg"/><h3 data-i="o5t">Custom solution</h3><p data-i="o5">Integration with your IT systems and multi-site rollouts.</p></div>
+</div>
+</div></section>
+<section id="chi-siamo"><div class="wrap about">
+<div>
+<div class="eyebrow" data-i="a0">About us</div>
+<h2 data-i="a1">A startup born in Florence.</h2>
+<p class="sub" data-i="a2" style="margin:0">Tradooko is based in Grassina, Bagno a Ripoli (Florence). Founder Niccolò Raffaelli is an industrial designer with a background in luxury and design.</p>
+</div>
+<img alt="Two Tradooko team members hugging in front of the stand" loading="lazy" src="/img/team-stand.jpg" style="width:100%;border-radius:18px;border:1px solid var(--line)"/>
+</div></section>
+<section class="alt" id="premi"><div class="wrap">
+<div class="eyebrow" data-i="pm0">Awards and recognition</div>
+<h2 data-i="pm1">Recognized for inclusion.</h2>
+<div class="award-block">
+<h3 data-i="pm2t">Best Digital Startup for Inclusion</h3>
+<p class="meta" data-i="pm2m">Accessibility for Future 2025 · Udine, September 2025</p>
+<p data-i="pm2">Tradooko won the startup competition at Accessibility for Future 2025.</p>
+<div class="gallery g3p">
+<figure><img alt="Award presentation on stage at Accessibility for Future 2025" loading="lazy" src="/img/aff-premiazione.jpg"/></figure>
+<figure><img alt="The winners on stage at Accessibility for Future 2025" loading="lazy" src="/img/aff-gruppo.jpg"/></figure>
+<figure><img alt="Group photo at the Accessibility for Future 2025 awards" loading="lazy" src="/img/aff-palco.jpg"/></figure>
+</div>
+<p class="credit" data-i="pm2c">Photos © Willeasy Srl</p>
+</div>
+<div class="award-block">
+<h3 data-i="pm3t">Recognition from the Comitato dei Cento</h3>
+<p data-i="pm3">From foreigners to deaf people: a recognition for Tradooko.</p>
+<div class="gallery g2p">
+<figure><img alt="Ceremony of the Comitato dei Cento presenting Tradooko" loading="lazy" src="/img/cento-sala.jpg"/></figure>
+<figure><img alt="Group photo with the awards" loading="lazy" src="/img/cento-targhe.jpg"/></figure>
+</div>
+</div>
+</div></section>
+<section id="press"><div class="wrap">
+<div class="eyebrow" data-i="pr0">In the press</div>
+<h2 data-i="pr1">Tradooko in the news.</h2>
+<div class="grid g3" style="margin-top:28px">
+<a class="card" href="https://www.gonews.it/?p=1291502" rel="noopener" target="_blank"><h3 data-i="pr2t">GoNews</h3><p data-i="pr2">A Florence app for simultaneous translation, useful for deaf people.</p></a>
+<a class="card" href="https://www.notizie.it/guide/tech/2025/" rel="noopener" target="_blank"><h3 data-i="pr3t">Notizie.it</h3><p data-i="pr3">Tradooko wins the Accessibility For Future 2025 Startup Competition.</p></a>
+<a class="card" href="https://www.lanazione.it/firenze/cronaca/firenze-nasce-una-app-per-la-traduzione-simultanea-che-apre-ai-non-udenti-1bbb4f53" rel="noopener" target="_blank"><h3 data-i="pr4t">La Nazione</h3><p data-i="pr4">Tradooko is born in Florence: simultaneous translation in one click, with live captions for people who cannot hear.</p></a>
+<a class="card" href="https://www.lanazione.it/firenze/cronaca/la-prima-app-che-aiuta-874204cf" rel="noopener" target="_blank"><h3 data-i="pr5t">La Nazione</h3><p data-i="pr5">Bagno a Ripoli will be the first Italian municipality to adopt Tradooko, after the certification by the Florence section of the Italian National Association of the Deaf.</p></a>
+<a class="card" href="https://www.lanazione.it/firenze/cronaca/lurp-in-tutte-le-lingue-a4d2feb0" rel="noopener" target="_blank"><h3 data-i="pr6t">La Nazione</h3><p data-i="pr6">Impruneta also chooses Tradooko for its public relations office, to talk with foreign citizens.</p></a>
+<a class="card" href="https://www.lanazione.it/firenze/cronaca/dagli-stranieri-alle-persone-sorde-41c82490" rel="noopener" target="_blank"><h3 data-i="pr7t">La Nazione</h3><p data-i="pr7">Tradooko awarded for innovation and inclusion by the Comitato dei Cento.</p></a>
+</div>
+<details class="more"><summary class="btn ghost"><span data-i="pr15">All articles (+7)</span></summary>
+<div class="grid g3" style="margin-top:22px">
+<a class="card" href="https://www.quotidiano.net/luce/attualita/tradooko-app-traduzione-simultanea-x5y13wsb" rel="noopener" target="_blank"><h3 data-i="pr8t">Luce (QN)</h3><p data-i="pr8">Tradooko, the simultaneous translation app designed for deaf people too, from a Florence startup.</p></a>
+<a class="card" href="https://www.intoscana.it/it/tradooko-app-barriere-linguistiche/" rel="noopener" target="_blank"><h3 data-i="pr9t">inToscana</h3><p data-i="pr9">The Tuscan app created by Niccolò Raffaelli, a tool for inclusion for people who cannot communicate freely.</p></a>
+<a class="card" href="https://daicollifiorentini.it/niccolo-raffaelli-e-un-progetto-unico-al-mondo-in-un-garage-di-grassina-e-nata-tradooko/" rel="noopener" target="_blank"><h3 data-i="pr10t">Dai Colli Fiorentini</h3><p data-i="pr10">From a garage in Grassina to the world's first continuous simultaneous translation app.</p></a>
+<a class="card" href="https://www.quiantella.it/il-traduttore-simultaneo-poliglotta-e-un-app-made-in-grassina/" rel="noopener" target="_blank"><h3 data-i="pr11t">Qui Antella</h3><p data-i="pr11">The app made in Grassina: continuous simultaneous translation, with a social function for deaf people.</p></a>
+<a class="card" href="https://www.quiantella.it/nasce-a-grassina-la-prima-app-che-favorisce-laccesso-delle-persone-sorde-ai-servizi-pubblici/" rel="noopener" target="_blank"><h3 data-i="pr12t">Qui Antella</h3><p data-i="pr12">The agreement between the Florence section of the Italian National Association of the Deaf and Tradooko on access to public services for deaf people.</p></a>
+<a class="card" href="https://www.055firenze.it/art/233033/Firenze-nasce-Tradooko-la-prima-App-che-favorisce-laccesso-ai-servizi-delle-persone-sorde" rel="noopener" target="_blank"><h3 data-i="pr13t">055 Firenze</h3><p data-i="pr13">The app that makes services easier to reach for deaf people is born, after the agreement with ENS Florence.</p></a>
+<a class="card" href="https://www.piananotizie.it/nasce-a-firenze-la-prima-app-che-favorisce-laccesso-delle-persone-sorde-ai-servizi/" rel="noopener" target="_blank"><h3 data-i="pr14t">Piana Notizie</h3><p data-i="pr14">The agreement between ENS Florence and Tradooko to break language barriers and ease access to services.</p></a>
+</div></details>
+</div></section>
+<section class="alt final" id="contatti"><div class="wrap">
+<h2 data-i="f1">Want to know more?</h2>
+<p class="sub" data-i="f2" style="margin:0 auto">Write to us and we'll show you Tradooko in your own setting.</p>
+<a class="btn" href="mailto:info@tradooko.com">info@tradooko.com</a>
+<p style="margin-top:18px"><a href="/en/faq/" style="text-decoration:underline">Frequently asked questions</a></p>
+</div></section>
+</main>
+<footer><div class="wrap foot">
+<div><img alt="Tradooko®" src="/img/logo.png" style="height:30px;width:auto;display:block;margin-bottom:8px"/><br/>Grassina (Bagno a Ripoli), 50012 Firenze, Italia<br/><a href="mailto:info@tradooko.com">info@tradooko.com</a></div>
+<ul>
+<li><a href="/en/municipalities/">Municipalities</a></li><li><a href="/en/airports/">Airports</a></li><li><a href="/en/universities/">Universities</a></li><li><a href="/en/events/">Events</a></li>
+<li><a href="/en/faq/">FAQ</a></li>
+<li><a href="https://www.tradooko.com/privacyandpolicy">Privacy &amp; Policy (in Italian)</a></li>
+<li><a href="https://www.tradooko.com/termsandconditions">Terms &amp; Conditions (in Italian)</a></li>
+</ul>
+<div>© 2026 Tradooko</div>
+</div></footer>
+<script>
+
+
+(function(){var b=document.getElementById('vidplay');if(!b)return;
+b.addEventListener('click',function(){var box=document.getElementById('vidbox');
+var f=document.createElement('iframe');
+f.src='https://www.youtube-nocookie.com/embed/jw556zj5iB4?autoplay=1&rel=0&cc_load_policy=1&playsinline=1';
+f.title='Tradooko presentation video';f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';f.allowFullscreen=true;f.referrerPolicy='strict-origin-when-cross-origin';
+box.innerHTML='';box.appendChild(f);});})();
+</script>
+</body>
+</html>
